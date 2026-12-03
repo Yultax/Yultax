@@ -27,7 +27,7 @@ and completed the **Tourist Guidance** program at **Cappadocia University**.
   Office, YÖK, KYK, and other sources. Students can compare programs and see
   admissions data, nearby student housing, and career outlooks together. It
   reached 1.5 million views and 38,000+ users in summer 2024.
-- **[LOCA](https://github.com/Yultax/loca-app)**: a prototype for monitoring
+- **[LOCA](https://github.com/yurtbilir/loca-app)**: a prototype for monitoring
   potatoes stored in underground caves. It estimates spoilage risk by weighting
   simulated temperature, humidity, and gas readings alongside time in storage
   relative to the potato variety's dormancy period. It compares selling now
@@ -48,7 +48,7 @@ and completed the **Tourist Guidance** program at **Cappadocia University**.
 - **[Better SRS](https://github.com/bilkenters/better-srs)**: a browser extension
   for SRS, the site Bilkent students use every day. It adds exam countdowns,
   grade and attendance badges next to each course, and a toggle built into SRS.
-- **[LOCA](https://github.com/Yultax/loca-app)**: the source for our
+- **[LOCA](https://github.com/yurtbilir/loca-app)**: the source for our
   Cave2Cloud hackathon prototype.
 
 ### Technologies
@@ -59,7 +59,7 @@ Kubernetes, and Prometheus.
 ### Contact
 
 [Portfolio](https://portfolyo.bilkenters.com/)
-[GitHub](https://github.com/Yultax)
+[GitHub](https://github.com/yurtbilir)
 [Email](mailto:arda@kocumbe.com)
 
 ### Recent open-source pull requests
@@ -75,8 +75,8 @@ Kubernetes, and Prometheus.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yultax/Yultax/output/snake-dark.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yultax/Yultax/output/snake-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yurtbilir/Yultax/output/snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/yurtbilir/Yultax/output/snake-light.svg" width="100%">
   </picture>
 </p>
 
