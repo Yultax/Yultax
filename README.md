@@ -1,28 +1,9 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yultax/Yultax/output/snake-dark.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yultax/Yultax/output/snake-light.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center"><sub>Contribution graph, redrawn every week.</sub></p>
-
 # Arda Faruk Yurtbilir
 
 **I build software for campus life, data, and infrastructure.** I created
 **bilkenters.com** for Bilkent students and built **Nöbetçi** to make Kubernetes
 incidents easier to investigate. I also contribute Turkish language fixes to
 open-source projects.
-
-Since September 2026, I've been a Software Developer Intern on the **Liman MYS**
-team at **HAVELSAN**, working on a web platform for centrally managing Windows
-and Linux clients, servers, and network devices.
-
-Before that, I built **opaxONE**, a Flutter app for monitoring and controlling
-alarm panels, as a Mobile Application Developer Intern at **OPAX Security
-Systems** (June–August 2026). At **Armikom Yazılım** in **Hacettepe Teknokent**,
-I configured SQL databases and data connections for tourism software as a
-Software Developer Intern (July–August 2025).
 
 I study **Information Systems and Technologies (CTIS)** at **Bilkent University**
 and completed the **Tourist Guidance** program at **Cappadocia University**.
@@ -73,3 +54,12 @@ Kubernetes, and Prometheus.
 - [Added some quotes and fixed a typo.](https://github.com/monkeytypegame/monkeytype/pull/1730) on **monkeytypegame/monkeytype**
 - [Update index.js](https://github.com/xrenata/djs-handler/pull/1) on **xrenata/djs-handler**
 <!-- prs:end -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yultax/Yultax/output/snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yultax/Yultax/output/snake-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center"><sub>Contribution graph, redrawn every week.</sub></p>
