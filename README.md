@@ -9,11 +9,11 @@ and completed the **Tourist Guidance** program at **Cappadocia University**.
 
 ### What I'm building right now
 
-- **[bilkenters.com](https://bilkenters.com/)**: dining menus, shuttle times,
-  course schedules, and GPA tools for Bilkent students. The dining menu I
-  built was displayed on campus cafeteria screens. Google Search Console
-  recorded 513,000 impressions and 20,900 clicks from June 15 to September 14,
-  2026. Built with Next.js and Supabase.
+- **[bilkenters.com](https://bilkenters.com/)**: a virtual campus that people
+  across Bilkent use every day, with dining menus, shuttle times, course
+  schedules, and GPA tools in one place. It gets about 2,000 visitors a day,
+  and the dining menu I built was displayed on campus cafeteria screens. Built
+  with Next.js and Supabase.
 - **OPAX Nöbet**: a dashboard that translates incoming alarm signals
   into plain Turkish and shows them live in the browser.
 - **[İhale Kapısı (ihalekapisi.com)](https://www.ihalekapisi.com/)**: a real
