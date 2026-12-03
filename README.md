@@ -1,9 +1,8 @@
 # Arda Faruk Yurtbilir
 
 **I build software for campus life, data, and infrastructure.** I created
-**bilkenters.com** for Bilkent students and built **Nöbetçi** to make Kubernetes
-incidents easier to investigate. I also contribute Turkish language fixes to
-open-source projects.
+**bilkenters.com** for Bilkent students. I also contribute Turkish language fixes
+to open-source projects.
 
 I study **Information Systems and Technologies (CTIS)** at **Bilkent University**
 and completed the **Tourist Guidance** program at **Cappadocia University**.
@@ -15,40 +14,42 @@ and completed the **Tourist Guidance** program at **Cappadocia University**.
   built was displayed on campus cafeteria screens. Google Search Console
   recorded 513,000 impressions and 20,900 clicks from June 15 to September 14,
   2026. Built with Next.js and Supabase.
-- **[İhale Kapısı](https://www.ihalekapisi.com/)**: a real estate auction platform
-  that turns public foreclosure notices into searchable property data and map
-  views. Built with Python, SQL, and Mapbox.
+- **OPAX Nöbet**: a self-hosted dashboard that translates incoming alarm signals
+  into plain Turkish and shows them live in the browser.
+- **[İhale Kapısı (ihalekapisi.com)](https://www.ihalekapisi.com/)**: a real
+  estate auction platform that turns public foreclosure notices into searchable
+  property data and map views. Built with Python, SQL, and Mapbox.
 
 ### What I've built
 
-- **[Koçum Be!](https://kocumbe.com/)**: a university-choice platform that brings
-  education, housing, and career data from İŞKUR, the Turkish Presidency's Human
-  Resources Office, YÖK, KYK, and other sources into one place. It reached
-  1.5 million views and more than 38,000 users in summer 2024.
-- **[Nöbetçi](https://github.com/Yultax/k8s-nobetci)**: a lightweight Kubernetes
-  monitor. It spots unusual changes in Prometheus metrics, groups related
-  findings into one incident, and shows them on a live dashboard. Built with
-  Python's standard library.
+- **[Koçum Be! (kocumbe.com)](https://kocumbe.com/)**: a university-choice
+  platform that pulls data from İŞKUR, the Turkish Presidency's Human Resources
+  Office, YÖK, KYK, and other sources. Students can compare programs and see
+  admissions data, nearby student housing, and career outlooks together. It
+  reached 1.5 million views and 38,000+ users in summer 2024.
 - **[LOCA](https://github.com/Yultax/loca-app)**: a prototype for monitoring
-  potatoes stored in underground caves. Its dashboard uses simulated sensor
-  readings to flag storage risks. Our two-person team received an honorable
-  mention at Kapadokya Hackathon 2026. Built with Next.js and TypeScript.
+  potatoes stored in underground caves. It estimates spoilage risk by weighting
+  simulated temperature, humidity, and gas readings alongside time in storage
+  relative to the potato variety's dormancy period. It compares selling now
+  versus waiting 7 or 14 days, factoring in expected prices, spoilage, and
+  shipping emissions costs. Our team took first place in the special awards
+  category at Kapadokya Hackathon 2026 and won a cash prize. Built with Next.js
+  and TypeScript.
+- **School projects:** [COMD Inventory](https://github.com/bilkenters/comd-inventory)
+  tracks equipment requests, approvals, checkouts, and returns for Bilkent
+  University. [Ambar](https://ambar.bilkent.codes/) uses air sensor readings to
+  estimate where condensation can form on apples in cold storage.
 
 ### Open source
 
 - **[bilkent-data](https://github.com/bilkenters/bilkent-data)**: a scraper and
   automatically updated JSON dataset for Bilkent STARS courses, schedules,
   curricula, and grade averages. It powers the course tools on bilkenters.com.
-- **[Better SRS](https://github.com/bilkenters/better-srs)**: a browser
-  extension that puts upcoming exams, grades, and attendance on the Bilkent SRS
-  dashboard.
-- **[Nöbetçi](https://github.com/Yultax/k8s-nobetci)**: the source for my
-  Kubernetes anomaly monitor.
+- **[Better SRS](https://github.com/bilkenters/better-srs)**: a browser extension
+  for SRS, the site Bilkent students use every day. It adds exam countdowns,
+  grade and attendance badges next to each course, and a toggle built into SRS.
 - **[LOCA](https://github.com/Yultax/loca-app)**: the source for our
   Cave2Cloud hackathon prototype.
-- **[COMD Inventory](https://github.com/bilkenters/comd-inventory)**: an
-  equipment checkout system for university departments, covering requests,
-  approvals, checkouts, and returns.
 
 ### Technologies
 
