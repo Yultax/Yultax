@@ -9,11 +9,11 @@ and completed the **Tourist Guidance** program at **Cappadocia University**.
 
 ### What I'm building right now
 
-- **[bilkenters.com](https://bilkenters.com/)**: dining menus, shuttle times,
-  course schedules, and GPA tools for Bilkent students. The dining menu I
-  built was displayed on campus cafeteria screens. Google Search Console
-  recorded 513,000 impressions and 20,900 clicks from June 15 to September 14,
-  2026. Built with Next.js and Supabase.
+- **[bilkenters.com](https://bilkenters.com/)**: a virtual campus that people
+  across Bilkent use every day, with dining menus, shuttle times, course
+  schedules, and GPA tools in one place. It gets about 2,000 visitors a day,
+  and the dining menu I built was displayed on campus cafeteria screens. Built
+  with Next.js and Supabase.
 - **OPAX Nöbet**: a dashboard that translates incoming alarm signals
   into plain Turkish and shows them live in the browser.
 - **[İhale Kapısı (ihalekapisi.com)](https://www.ihalekapisi.com/)**: a real
@@ -32,8 +32,7 @@ and completed the **Tourist Guidance** program at **Cappadocia University**.
   simulated temperature, humidity, and gas readings alongside time in storage
   relative to the potato variety's dormancy period. It compares selling now
   versus waiting 7 or 14 days, factoring in expected prices, spoilage, and
-  shipping emissions costs. Our team took first place in the special awards
-  category at Kapadokya Hackathon 2026 and won a cash prize. Built with Next.js
+  shipping emissions costs. Our team won a cash prize at Kapadokya Hackathon 2026. Built with Next.js
   and TypeScript.
 - **School projects:** [COMD Inventory](https://github.com/bilkenters/comd-inventory)
   tracks equipment requests, approvals, checkouts, and returns for Bilkent
@@ -61,17 +60,6 @@ Kubernetes, and Prometheus.
 [Portfolio](https://portfolyo.bilkenters.com/)
 [GitHub](https://github.com/yurtbilir)
 [Email](mailto:arda@kocumbe.com)
-
-### Recent open-source pull requests
-
-<!-- prs:start -->
-- [Fix some typos.](https://github.com/Mehmetali345Dev/website/pull/7) on **Mehmetali345Dev/website**
-- [Update Discord Tag](https://github.com/electromeow/electromeow/pull/1) on **electromeow/electromeow**
-- [Update info.html](https://github.com/skullbite/skellypupper.dev/pull/1) on **skullbite/skellypupper.dev**
-- [Update turkish.json](https://github.com/monkeytypegame/monkeytype/pull/1753) on **monkeytypegame/monkeytype**
-- [Added some quotes and fixed a typo.](https://github.com/monkeytypegame/monkeytype/pull/1730) on **monkeytypegame/monkeytype**
-- [Update index.js](https://github.com/xrenata/djs-handler/pull/1) on **xrenata/djs-handler**
-<!-- prs:end -->
 
 <p align="center">
   <picture>
