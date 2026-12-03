@@ -61,17 +61,6 @@ Kubernetes, and Prometheus.
 [GitHub](https://github.com/yurtbilir)
 [Email](mailto:arda@kocumbe.com)
 
-### Recent open-source pull requests
-
-<!-- prs:start -->
-- [Fix some typos.](https://github.com/Mehmetali345Dev/website/pull/7) on **Mehmetali345Dev/website**
-- [Update Discord Tag](https://github.com/electromeow/electromeow/pull/1) on **electromeow/electromeow**
-- [Update info.html](https://github.com/skullbite/skellypupper.dev/pull/1) on **skullbite/skellypupper.dev**
-- [Update turkish.json](https://github.com/monkeytypegame/monkeytype/pull/1753) on **monkeytypegame/monkeytype**
-- [Added some quotes and fixed a typo.](https://github.com/monkeytypegame/monkeytype/pull/1730) on **monkeytypegame/monkeytype**
-- [Update index.js](https://github.com/xrenata/djs-handler/pull/1) on **xrenata/djs-handler**
-<!-- prs:end -->
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yurtbilir/yurtbilir/output/snake-dark.svg">
