@@ -14,7 +14,7 @@ and completed the **Tourist Guidance** program at **Cappadocia University**.
   built was displayed on campus cafeteria screens. Google Search Console
   recorded 513,000 impressions and 20,900 clicks from June 15 to September 14,
   2026. Built with Next.js and Supabase.
-- **OPAX Nöbet**: a self-hosted dashboard that translates incoming alarm signals
+- **OPAX Nöbet**: a dashboard that translates incoming alarm signals
   into plain Turkish and shows them live in the browser.
 - **[İhale Kapısı (ihalekapisi.com)](https://www.ihalekapisi.com/)**: a real
   estate auction platform that turns public foreclosure notices into searchable
