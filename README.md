@@ -32,8 +32,7 @@ and completed the **Tourist Guidance** program at **Cappadocia University**.
   simulated temperature, humidity, and gas readings alongside time in storage
   relative to the potato variety's dormancy period. It compares selling now
   versus waiting 7 or 14 days, factoring in expected prices, spoilage, and
-  shipping emissions costs. Our team took first place in the special awards
-  category at Kapadokya Hackathon 2026 and won a cash prize. Built with Next.js
+  shipping emissions costs. Our team won a cash prize at Kapadokya Hackathon 2026. Built with Next.js
   and TypeScript.
 - **School projects:** [COMD Inventory](https://github.com/bilkenters/comd-inventory)
   tracks equipment requests, approvals, checkouts, and returns for Bilkent
