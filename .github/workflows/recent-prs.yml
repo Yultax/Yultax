@@ -1,0 +1,44 @@
+name: Update recent pull requests
+
+on:
+  schedule:
+    - cron: "0 4 * * 1,4"
+  workflow_dispatch:
+
+concurrency:
+  group: recent-prs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Collect and write the six most recently updated external pull requests
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: |
+          gh api --method GET search/issues \
+            -f "q=author:$PROFILE_OWNER type:pr -is:unmerged -user:$PROFILE_OWNER is:public" \
+            -f sort=updated -f order=desc -F per_page=100 \
+            | jq -r --arg owner "$PROFILE_OWNER" '
+                def safe_title: @html | gsub("\\\\"; "&#92;") | gsub("\\["; "&#91;") | gsub("\\]"; "&#93;") | gsub("[\r\n]"; " ");
+                [.items[] | select(((.user.login // "") | ascii_downcase) == ($owner | ascii_downcase))][:6][]
+                | "- [\(.title | safe_title)](\(.html_url)) on **\(.repository_url | sub(".*/repos/"; ""))**"
+              ' \
+            | python .github/scripts/update_readme.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --quiet --cached && echo "no change" && exit 0
+          git commit -m "Update recent pull requests"
+          git push
