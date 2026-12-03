@@ -7,22 +7,43 @@
 
 <p align="center"><sub>Contribution graph, redrawn every week.</sub></p>
 
-# Yultax
+# Arda Faruk Yurtbilir
 
-**I build tools that turn monitoring data into decisions.** My projects range
-from Kubernetes observability to a hackathon prototype for underground potato
-storage. I also contribute Turkish language fixes to open-source projects.
+**I build software for campus life, data, and infrastructure.** I created
+**bilkenters.com** for Bilkent students and built **Nöbetçi** to make Kubernetes
+incidents easier to investigate. I also contribute Turkish language fixes to
+open-source projects.
+
+Since September 2026, I've been a Software Developer Intern on the **Liman MYS**
+team at **HAVELSAN**, working on a web platform for centrally managing Windows
+and Linux clients, servers, and network devices.
+
+Before that, I built **opaxONE**, a Flutter app for monitoring and controlling
+alarm panels, as a Mobile Application Developer Intern at **OPAX Security
+Systems** (June–August 2026). At **Armikom Yazılım** in **Hacettepe Teknokent**,
+I configured SQL databases and data connections for tourism software as a
+Software Developer Intern (July–August 2025).
+
+I study **Information Systems and Technologies (CTIS)** at **Bilkent University**
+and completed the **Tourist Guidance** program at **Cappadocia University**.
 
 ### What I build
 
+- **[bilkenters.com](https://bilkenters.com/)**: dining menus, shuttle times,
+  course schedules, and GPA tools for Bilkent students. The dining menu I
+  built was displayed on campus cafeteria screens. Built with Next.js and
+  Supabase.
+- **[İhale Kapısı](https://www.ihalekapisi.com/)**: a real estate auction platform
+  that turns public foreclosure notices into searchable property data and map
+  views. Built with Python, SQL, and Mapbox.
 - **[Nöbetçi](https://github.com/Yultax/k8s-nobetci)**: a lightweight Kubernetes
   monitor. It spots unusual changes in Prometheus metrics, groups related
   findings into one incident, and shows them on a live dashboard. Built with
   Python's standard library.
-- **[LOCA](https://github.com/Yultax/loca-app)**: a Kapadokya Hackathon prototype
-  for monitoring potatoes stored in underground caves. Its dashboard uses
-  simulated sensor readings to show storage conditions and flag risks. Built
-  with Next.js and TypeScript.
+- **[LOCA](https://github.com/Yultax/loca-app)**: a prototype for monitoring
+  potatoes stored in underground caves. Its dashboard uses simulated sensor
+  readings to flag storage risks. Our two-person team received an honorable
+  mention at Kapadokya Hackathon 2026. Built with Next.js and TypeScript.
 
 ### Open source
 
@@ -33,11 +54,14 @@ storage. I also contribute Turkish language fixes to open-source projects.
 
 ### Technologies
 
-I work with Python, TypeScript, Next.js, Kubernetes, and Prometheus.
+I work with Python, TypeScript, Next.js, Flutter, Dart, PostgreSQL, Supabase,
+Kubernetes, and Prometheus.
 
 ### Contact
 
-[Portfolio](https://yultax.github.io/)
+[Portfolio](https://portfolyo.bilkenters.com/)
+[GitHub](https://github.com/Yultax)
+[Email](mailto:arda@kocumbe.com)
 
 ### Recent open-source pull requests
 
