@@ -1,15 +1,17 @@
 <p align="center">
-  <img src="pixel-pulse.svg" width="480" alt="A pixel-art terminal with a block-letter Y and a green signal trace">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yultax/Yultax/output/snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yultax/Yultax/output/snake-light.svg" width="100%">
+  </picture>
 </p>
 
-<p align="center"><sub>Pixel Pulse, a terminal-inspired nod to the shared canvas below.</sub></p>
+<p align="center"><sub>Contribution graph, redrawn every week.</sub></p>
 
 # Yultax
 
-**I build tools that make it easier to see what's going on.** I've built a
-Kubernetes monitor that groups related alerts into incidents and a hackathon
-prototype for monitoring potatoes in underground storage. I also keep a shared
-pixel canvas on this profile for anyone to draw on.
+**I build tools that turn monitoring data into decisions.** My projects range
+from Kubernetes observability to a hackathon prototype for underground potato
+storage. I also contribute Turkish language fixes to open-source projects.
 
 ### What I build
 
@@ -22,30 +24,28 @@ pixel canvas on this profile for anyone to draw on.
   simulated sensor readings to show storage conditions and flag risks. Built
   with Next.js and TypeScript.
 
-### Open-source contributions
+### Open source
 
 - **[Monkeytype](https://github.com/monkeytypegame/monkeytype/pull/1753)**:
-  updated the Turkish typing word list.
+  updated the Turkish 1,000-word typing list.
 - **[ShareX](https://github.com/ShareX/ShareX/pull/5717)**: fixed typos in the
   Turkish translation.
 
 ### Technologies
 
-I work with Python, TypeScript, Next.js, Svelte, Kubernetes, and Prometheus.
+I work with Python, TypeScript, Next.js, Kubernetes, and Prometheus.
 
-### Elsewhere
+### Contact
 
-[Personal website](https://yultax.github.io/)
+[Portfolio](https://yultax.github.io/)
 
-<p align="center">
-  <a href="https://placefile-yultax.officialyultax.workers.dev/u/yultax/tap">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://placefile-yultax.officialyultax.workers.dev/u/yultax/canvas.svg?theme=dark">
-      <img ismap src="https://placefile-yultax.officialyultax.workers.dev/u/yultax/canvas.svg?theme=light" width="846" alt="Shared pixel canvas. Click a square to toggle it.">
-    </picture>
-  </a>
-</p>
+### Recent open-source pull requests
 
-<p align="center"><sub>Shared pixel canvas. Click a square to toggle it.</sub></p>
-
-![Profile views](https://hits.sh/github.com/Yultax.svg?label=profile%20views&color=ff0000)
+<!-- prs:start -->
+- [Fix some typos.](https://github.com/Mehmetali345Dev/website/pull/7) on **Mehmetali345Dev/website**
+- [Update Discord Tag](https://github.com/electromeow/electromeow/pull/1) on **electromeow/electromeow**
+- [Update info.html](https://github.com/skullbite/skellypupper.dev/pull/1) on **skullbite/skellypupper.dev**
+- [Update turkish.json](https://github.com/monkeytypegame/monkeytype/pull/1753) on **monkeytypegame/monkeytype**
+- [Added some quotes and fixed a typo.](https://github.com/monkeytypegame/monkeytype/pull/1730) on **monkeytypegame/monkeytype**
+- [Update index.js](https://github.com/xrenata/djs-handler/pull/1) on **xrenata/djs-handler**
+<!-- prs:end -->
